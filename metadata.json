@@ -1,0 +1,7 @@
+{
+  "name": "ReshaMysuru",
+  "description": "Digital welfare and smart advisory platform for Mysuru district sericulture farmers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
